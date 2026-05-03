@@ -4,75 +4,111 @@ export const jobTemplates = {
     subject: 'Application for React Native Developer Position',
     body: `Dear Hiring Manager,
 
-I am writing to express my strong interest in the React Native Developer position. With over 3 years of experience in mobile application development, I have a proven track record of building high-performance, scalable cross-platform applications.
+I am writing to apply for the React Native Developer position. I have hands-on experience building cross-platform mobile applications with a focus on performance, scalability, and user experience.
 
-My technical expertise includes:
-- React Native & React.js
-- Redux / Context API
-- Native module integration
-- UI/UX implementation with Pixel-perfection
-- Performance optimization
+My key skills include:
+- React Native and React.js
+- Firebase integration and RESTful APIs
+- State management (Context API / Redux)
+- Clean UI implementation and responsive design
+- App performance optimization
 
-I have attached my resume for your review. I look forward to discussing how my skills and experience can contribute to your team.
+I have developed projects like SkillUp, a mobile learning app with authentication, real-time features, and interactive UI.
 
-Best regards,
-[Your Name]`
+I have attached my resume for your review and would welcome the opportunity to discuss how I can contribute to your team.
+
+Best regards,  
+Ankit Kumar`
   },
+
   'full-stack-developer': {
     label: 'Full Stack Developer (MERN)',
     subject: 'Application for Full Stack Developer Position',
     body: `Dear Hiring Manager,
 
-I am enthusiastic about the Full Stack Developer opening. As a developer with extensive experience in the MERN stack (MongoDB, Express, React, Node.js), I am confident in my ability to deliver robust end-to-end solutions.
+I am excited to apply for the Full Stack Developer position. I have practical experience building scalable applications using the MERN stack (MongoDB, Express.js, React.js, Node.js).
 
-Key highlights of my experience:
-- Developing responsive front-end interfaces with React.js
-- Designing and implementing RESTful APIs with Node.js & Express
-- Managing complex database architectures with MongoDB
-- Implementing authentication and security best practices
-- Deploying and maintaining cloud-based applications
+My experience includes:
+- Developing responsive user interfaces using React.js
+- Building RESTful APIs with Node.js and Express
+- Implementing JWT authentication and role-based access
+- Designing optimized MongoDB schemas
+- Deploying full-stack applications on cloud platforms
 
-Please find my resume attached. I would appreciate the opportunity to discuss my background further.
+I have built projects like Valdio (an e-commerce platform) and VibeSync (a real-time group planning app).
 
-Best regards,
-[Your Name]`
+Please find my resume attached. I look forward to discussing this opportunity further.
+
+Best regards,  
+Ankit Kumar`
   },
+
   'frontend-developer': {
     label: 'Frontend Developer',
     subject: 'Application for Frontend Developer Position',
     body: `Dear Hiring Manager,
 
-I am writing to apply for the Frontend Developer position. I am a detail-oriented developer passionate about creating intuitive and visually stunning user experiences.
+I am writing to apply for the Frontend Developer position. I am passionate about building clean, responsive, and user-friendly interfaces.
 
-My core competencies include:
-- HTML5, CSS3, and modern JavaScript (ES6+)
-- React.js and state management libraries
-- Responsive design and CSS-in-JS / TailwindCSS
-- Frontend performance optimization and SEO
-- Collaboration with design and backend teams
+My core skills include:
+- HTML5, CSS3, and JavaScript (ES6+)
+- React.js and modern frontend tools
+- Tailwind CSS and responsive design
+- Performance optimization and UI consistency
+- Cross-browser compatibility
 
-I have attached my resume and would love to share more about my previous projects.
+I enjoy turning designs into high-quality user experiences and collaborating with backend teams.
 
-Best regards,
-[Your Name]`
+I have attached my resume and would be happy to discuss my work in detail.
+
+Best regards,  
+Ankit Kumar`
   },
+
   'backend-developer': {
     label: 'Backend Developer',
     subject: 'Application for Backend Developer Position',
     body: `Dear Hiring Manager,
 
-I am highly interested in the Backend Developer position. I specialize in building scalable, secure, and efficient server-side architectures.
+I am applying for the Backend Developer position. I specialize in building secure, scalable, and efficient server-side systems.
 
-My technical background includes:
-- Node.js, Express, and Python/Django
-- Database management (PostgreSQL, MongoDB, Redis)
-- API design and documentation (Swagger/OpenAPI)
-- Microservices and containerization (Docker/Kubernetes)
-- CI/CD and cloud infrastructure (AWS/Azure)
+My technical expertise includes:
+- Node.js and Express.js
+- REST API development and integration
+- JWT authentication and security best practices
+- MongoDB and database optimization
+- API testing using Postman
 
-I have attached my resume for your consideration and look forward to hearing from you.
+I have experience building production-ready backend systems for real-world applications.
 
-Best regards,
-[Your Name]`
+Please find my resume attached. I look forward to your response.
+
+Best regards,  
+Ankit Kumar`
+  },
+
+  // ✅ NEW TEMPLATE ADDED
+  'software-developer': {
+    label: 'Software Developer',
+    subject: 'Application for Software Developer Position',
+    body: `Dear Hiring Manager,
+
+I am writing to express my interest in the Software Developer position. I am a Full Stack Developer with hands-on experience in building scalable web and mobile applications.
+
+My strengths include:
+- Strong knowledge of JavaScript, TypeScript, and modern frameworks
+- Experience with MERN stack and React Native
+- Building RESTful APIs and secure authentication systems
+- Problem-solving skills with a solid foundation in Data Structures & Algorithms
+- Developing real-world projects with clean and maintainable code
+
+Some of my key projects include Valdio (e-commerce platform), VibeSync (real-time collaboration app), and SkillUp (mobile learning app).
+
+I am eager to contribute my skills and grow as part of your team.
+
+Please find my resume attached. I would appreciate the opportunity to discuss further.
+
+Best regards,  
+Ankit Kumar`
   }
 };
