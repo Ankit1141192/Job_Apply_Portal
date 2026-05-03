@@ -21,7 +21,7 @@ const App = () => {
   // Fetch applications
   const fetchApplications = async () => {
     try {
-      const response = await fetch('http://localhost:5000/api/applications');
+      const response = await fetch('https://job-apply-portal.onrender.com/api/applications');
       const data = await response.json();
       setApplications(data);
     } catch (error) {
@@ -74,7 +74,7 @@ const App = () => {
     data.append('resume', resume);
 
     try {
-      const response = await fetch('http://localhost:5000/api/send-email', {
+      const response = await fetch('https://job-apply-portal.onrender.com/api/send-email', {
         method: 'POST',
         body: data,
       });
